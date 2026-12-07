@@ -1,0 +1,13 @@
+{
+  "name": "nello",
+  "version": "1.0.0",
+  "description": "Ask about the week, meltdown patterns, the last time something happened, and a summary for the doctor or IEP team. Your own Nello data, read-only; connect with a one-time code from the Nello app. By Adelyons.",
+  "mcpServers": {
+    "nello": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/nello/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
