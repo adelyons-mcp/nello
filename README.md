@@ -16,7 +16,7 @@ gemini extensions install https://github.com/adelyons-mcp/nello
 1. In the Nello app, open **Export & reports → Connect an AI assistant (web: Family and devices)** and tap Connect. You get an 8-character
    code that works once, for ten minutes.
 2. In Gemini CLI, run `/mcp auth nello`. Your browser opens the authorize page; type the code.
-3. Ask in plain words. Tools: `period_summary`, `meltdown_patterns`, `list_meltdowns`, `last_time`, `search_log`, `report_summary`.
+3. Ask in plain words. Tools: `period_summary`, `meltdown_patterns`, `list_meltdowns`, `last_time`, `search_log`, `report_summary`, `log_meltdown`.
 
 Disconnect any time from the same screen in the app. Some apps include this with their paid plan
 or Pro; the app's Connect screen says so.
